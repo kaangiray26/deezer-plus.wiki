@@ -1,1 +1,0 @@
-Uses bootstrap's Modal component to show a prompt to let the user log in to Deezer.
