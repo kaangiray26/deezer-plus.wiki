@@ -1,4 +1,3 @@
-# Components
 - Player
 - LoginModal
 - NavBar
