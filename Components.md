@@ -1,0 +1,9 @@
+# Components
+- Player
+- LoginModal
+- NavBar
+- TrackContextMenu
+- TrackResult
+- AlbumResult
+- ArtistResult
+- DeezerProvider
